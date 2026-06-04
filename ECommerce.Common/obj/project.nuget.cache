@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "WOvnIV0TEmk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\ECommerce.Common.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abdulllah\\.nuget\\packages\\fluentvalidation\\11.11.0\\fluentvalidation.11.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

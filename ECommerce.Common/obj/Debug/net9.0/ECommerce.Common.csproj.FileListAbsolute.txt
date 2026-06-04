@@ -1,0 +1,12 @@
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\bin\Debug\net9.0\ECommerce.Common.deps.json
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\bin\Debug\net9.0\ECommerce.Common.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\bin\Debug\net9.0\ECommerce.Common.pdb
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.csproj.AssemblyReference.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.AssemblyInfoInputs.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.AssemblyInfo.cs
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.csproj.CoreCompileInputs.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\refint\ECommerce.Common.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ECommerce.Common.pdb
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.Common\obj\Debug\net9.0\ref\ECommerce.Common.dll

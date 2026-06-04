@@ -1,0 +1,1190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\ecommerce.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\ecommerce.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\product\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\product\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\product\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\product\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\product\\productfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\product\\productfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\ecommerce.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\ecommerce.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\extensions\\seedextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\extensions\\seedextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\identity\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\identity\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\cart\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\cart\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\repositories\\specificrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositories\\specificrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.api\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A5B246-1360-4A3E-BA5F-FD84DB61BDA2}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\dalserviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\dalserviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\bllserviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\bllserviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\interfaces\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\interfaces\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\interfaces\\services\\iimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\interfaces\\services\\iimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\interfaces\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\interfaces\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.bll\\interfaces\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2249E3E5-9E8F-4C51-87CC-EAC34B279435}|ECommerce.BLL\\ECommerce.BLL.csproj|solutionrelative:ecommerce.bll\\interfaces\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\order\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\order\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\ecommerce.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\ecommerce.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\cart\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\cart\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\cart\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\cart\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260602051657_baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ECommerce.DAL\\Migrations\\20260602051657_baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\data\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\data\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\validators\\validators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\validators\\validators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\cart\\editcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\cart\\editcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\interfaces\\reposetories\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\interfaces\\reposetories\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\order\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\order\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\order\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\order\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\category\\editcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\category\\editcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\helpers\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\helpers\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.common\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DCE85B3-494B-4201-88D4-98753400515D}|ECommerce.Common\\ECommerce.Common.csproj|solutionrelative:ecommerce.common\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\migrations\\20260601184643_orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260601184643_orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\migrations\\20260601182857_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260601182857_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\migrations\\20260601182352_cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260601182352_cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\migrations\\20260603192710_updateafteridentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260603192710_updateafteridentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|c:\\users\\menna\\desktop\\iti_fullstack.net\\api\\ecommerce.api\\ecommerce.dal\\migrations\\20260604055733_fixidentityrolemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D307C19A-895A-413B-8905-32EF4ACD4A0C}|ECommerce.DAL\\ECommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260604055733_fixidentityrolemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\ProductFilterDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Product\\ProductFilterDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\ProductFilterDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Product\\ProductFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:53:25.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Product\\UpdateProductDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\UpdateProductDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Product\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:08:05.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:12:05.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Interfaces\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IProductService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Interfaces\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:41:21.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\ProductService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Services\\ProductService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAADgvyoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:42:41.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ECommerce.API.http",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\ECommerce.API.http",
+              "RelativeDocumentMoniker": "ECommerce.API\\ECommerce.API.http",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\ECommerce.API.http",
+              "RelativeToolTip": "ECommerce.API\\ECommerce.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-03T19:11:25.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Product\\CreateProductDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\CreateProductDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Product\\CreateProductDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:56:36.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Product\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Product\\ProductDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Product\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:55:08.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Product.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T10:46:03.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\AuthService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Services\\AuthService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:35:41.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerce.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\appsettings.json",
+              "RelativeToolTip": "ECommerce.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T12:27:04.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ECommerce.BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\ECommerce.BLL.csproj",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\ECommerce.BLL.csproj",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\ECommerce.BLL.csproj",
+              "RelativeToolTip": "ECommerce.BLL\\ECommerce.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T18:38:05.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Program.cs",
+              "RelativeToolTip": "ECommerce.API\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvxwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T11:16:11.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAewBUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:10:44.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "ECommerce.API\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvx4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:04:01.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "ECommerce.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAewBEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:00:35.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20260604055733_FixIdentityRoleMapping.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260604055733_FixIdentityRoleMapping.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Migrations\\20260604055733_FixIdentityRoleMapping.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260604055733_FixIdentityRoleMapping.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Migrations\\20260604055733_FixIdentityRoleMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:57:34.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SeedExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Extensions\\SeedExtensions.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Extensions\\SeedExtensions.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Extensions\\SeedExtensions.cs",
+              "RelativeToolTip": "ECommerce.API\\Extensions\\SeedExtensions.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAADwvycAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:03:06.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T10:26:59.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAhwAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:53:41.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:11:47.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:11:41.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:40:28.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:10:29.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SpecificRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Repositories\\SpecificRepositories.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Repositories\\SpecificRepositories.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Repositories\\SpecificRepositories.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Repositories\\SpecificRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:15:54.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Identity\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Identity\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Identity\\JwtSettings.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Identity\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:20:25.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddToCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\AddToCartDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Cart\\AddToCartDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\AddToCartDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Cart\\AddToCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:33:42.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAABBwAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:11:59.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ImageController.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\ImageController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\ImageController.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.API\\Controllers\\ImageController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\ImageController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAABBwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:11:53.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DALServiceExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\DALServiceExtension.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\DALServiceExtension.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\DALServiceExtension.cs",
+              "RelativeToolTip": "ECommerce.DAL\\DALServiceExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T11:58:10.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20260603192710_UpdateAfterIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260603192710_UpdateAfterIdentity.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Migrations\\20260603192710_UpdateAfterIdentity.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260603192710_UpdateAfterIdentity.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Migrations\\20260603192710_UpdateAfterIdentity.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:27:10.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApplicationRole.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\ApplicationRole.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\ApplicationRole.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\ApplicationRole.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\ApplicationRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:20:28.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BLLServiceExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\BLLServiceExtension.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\BLLServiceExtension.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\BLLServiceExtension.cs",
+              "RelativeToolTip": "ECommerce.BLL\\BLLServiceExtension.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAABRwBEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:43:32.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeToolTip": "ECommerce.DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T11:52:10.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "ECommerce.DAL\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T20:05:29.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\OrderService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:42:25.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\ImageService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Services\\ImageService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\ImageService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Services\\ImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:42:08.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\CategoryService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:41:54.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Interfaces\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IOrderService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Interfaces\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:41:15.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IImageService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IImageService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Interfaces\\Services\\IImageService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\IImageService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Interfaces\\Services\\IImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:41:09.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Interfaces\\Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Interfaces\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAABRwAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:41:01.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\ICartService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Interfaces\\Services\\ICartService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Interfaces\\Services\\ICartService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Interfaces\\Services\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:40:56.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "ECommerce.BLL\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.BLL\\Services\\CartService.cs",
+              "RelativeToolTip": "ECommerce.BLL\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:38:35.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:37:36.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:37:31.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAABRwAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:09:24.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Order\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Order\\OrderItemDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Order\\OrderItemDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Order\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:48:27.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ECommerce.DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\ECommerce.DAL.csproj",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\ECommerce.DAL.csproj",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\ECommerce.DAL.csproj",
+              "RelativeToolTip": "ECommerce.DAL\\ECommerce.DAL.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAABBwA0AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T18:22:12.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Category\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Category\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Category\\CategoryDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Category\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:29:36.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Category.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\Category.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T10:44:31.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Cart\\CartItemDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\CartItemDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Cart\\CartItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:19:28.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\CartDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Cart\\CartDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\CartDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Cart\\CartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:26:10.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260602051657_baseentity.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260602051657_baseentity.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Migrations\\20260602051657_baseentity.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260602051657_baseentity.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Migrations\\20260602051657_baseentity.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:16:57.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Order.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:14:21.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Cart.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:13:23.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Base.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\Base.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\Base.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:13:14.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Validators.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\Validators\\Validators.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\Validators\\Validators.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\Validators\\Validators.cs",
+              "RelativeToolTip": "ECommerce.Common\\Validators\\Validators.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T20:10:41.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\CartItem.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:20:43.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Data\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Data\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Data\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:45:02.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "EditCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\EditCartDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Cart\\EditCartDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Cart\\EditCartDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Cart\\EditCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:35:18.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IProductRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Interfaces\\Reposetories\\IProductRepo.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Interfaces\\Reposetories\\IProductRepo.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Interfaces\\Reposetories\\IProductRepo.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Interfaces\\Reposetories\\IProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:41:07.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Order\\OrderDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Order\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Order\\OrderDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Order\\OrderDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:53:19.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CreateOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Order\\CreateOrderItemDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Order\\CreateOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Order\\CreateOrderItemDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Order\\CreateOrderItemDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:51:59.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260601184643_orderitem.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260601184643_orderitem.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Migrations\\20260601184643_orderitem.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260601184643_orderitem.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Migrations\\20260601184643_orderitem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:46:43.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Category\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Category\\CreateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Category\\CreateCategoryDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Category\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:37:19.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "EditCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Category\\EditCategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Category\\EditCategoryDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Category\\EditCategoryDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Category\\EditCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:37:43.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20260601182857_category.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260601182857_category.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Migrations\\20260601182857_category.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260601182857_category.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Migrations\\20260601182857_category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:28:57.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20260601182352_cartitem.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260601182352_cartitem.cs",
+              "RelativeDocumentMoniker": "ECommerce.DAL\\Migrations\\20260601182352_cartitem.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.DAL\\Migrations\\20260601182352_cartitem.cs",
+              "RelativeToolTip": "ECommerce.DAL\\Migrations\\20260601182352_cartitem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T18:23:53.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:50:07.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "ECommerce.Common\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:51:24.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\Helpers\\Pagination.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\Helpers\\Pagination.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\Helpers\\Pagination.cs",
+              "RelativeToolTip": "ECommerce.Common\\Helpers\\Pagination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:33:37.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\Results\\Result.cs",
+              "RelativeDocumentMoniker": "ECommerce.Common\\Results\\Result.cs",
+              "ToolTip": "C:\\Users\\Menna\\Desktop\\ITI_FullStack.Net\\API\\ECommerce.API\\ECommerce.Common\\Results\\Result.cs",
+              "RelativeToolTip": "ECommerce.Common\\Results\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:31:37.944Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

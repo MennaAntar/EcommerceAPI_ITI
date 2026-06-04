@@ -1,0 +1,17 @@
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\bin\Debug\net9.0\ECommerce.DAL.deps.json
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\bin\Debug\net9.0\ECommerce.DAL.runtimeconfig.json
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\bin\Debug\net9.0\ECommerce.DAL.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\bin\Debug\net9.0\ECommerce.DAL.pdb
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\bin\Debug\net9.0\ECommerce.Common.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\bin\Debug\net9.0\ECommerce.Common.pdb
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.csproj.AssemblyReference.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.AssemblyInfoInputs.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.AssemblyInfo.cs
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerc.37DF4472.Up2Date
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\refint\ECommerce.DAL.dll
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.pdb
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ECommerce.DAL.genruntimeconfig.cache
+C:\Users\Menna\Desktop\ITI_FullStack.Net\API\ECommerce.API\ECommerce.DAL\obj\Debug\net9.0\ref\ECommerce.DAL.dll
